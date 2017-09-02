@@ -9,9 +9,9 @@
 * [2D и 3D](https://github.com/mrkaban/Lpro/wiki/2D-и-3D)
 * [Графические редакторы](https://github.com/mrkaban/Lpro/wiki/Графические-редакторы)
 * [Прочие графические программы](https://github.com/mrkaban/Lpro/wiki/Прочие-графические-программы)
-* Финансы
-* Редакторы документов
-* Электронные книги
+* [Финансы](https://github.com/mrkaban/Lpro/wiki/Финансы)
+* [Редакторы документов](https://github.com/mrkaban/Lpro/wiki/Редакторы-документов)
+* [Электронные книги](https://github.com/mrkaban/Lpro/wiki/Электронные-книги)
 * Прочие офисные программы
 * Запись CD&DVD
 * Прочие программы для работы с дисками
